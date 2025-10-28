@@ -1,0 +1,1 @@
+In this project, I built a functional To-Do List Application using Python from scratch using Python concepts such as syntax, data types, control structures, functions, and error handling, all while creating a practical, interactive command-line application.
